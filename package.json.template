@@ -1,0 +1,38 @@
+{
+  "name": "{{PROJECT_NAME}}",
+  "version": "1.0.0",
+  "description": "{{PROJECT_DESCRIPTION}}",
+  "main": "{{MAIN_FILE}}",
+  "scripts": {
+    "dev": "{{DEV_COMMAND}}",
+    "build": "{{BUILD_COMMAND}}",
+    "start": "{{START_COMMAND}}",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint {{LINT_PATTERN}}",
+    "lint:fix": "eslint {{LINT_PATTERN}} --fix",
+    "format": "prettier --write {{FORMAT_PATTERN}}",
+    "typecheck": "{{TYPECHECK_COMMAND}}"
+  },
+  "keywords": [],
+  "author": "{{AUTHOR_INFO}}",
+  "license": "{{LICENSE}}",
+  "repository": {
+    "type": "git",
+    "url": "{{GIT_REPO}}"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "nodemon": "^3.0.0",
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}

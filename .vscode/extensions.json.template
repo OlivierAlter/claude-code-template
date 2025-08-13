@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "ms-vscode.vscode-typescript-next",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ms-vscode.vscode-json",
+    "bradlc.vscode-tailwindcss",
+    "ms-vscode.claude-dev",
+    "orta.vscode-jest",
+    "ms-vscode.vscode-github-issue-notebooks",
+    "GitHub.copilot",
+    "eamodio.gitlens"
+  ]
+}
